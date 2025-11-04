@@ -1,0 +1,24 @@
+<form (ngSubmit)="onsubmit()">
+    <div  class="input-group ">
+        <p>
+            <label for="initial-investment">Initial Investment</label>
+            <input name="initial-investment" type="number" id="initial-investment" [(ngModel)]="enterediamount">
+        </p>
+        <p>
+            <label for="annual-investment">Annual Investement</label>
+            <input name="annual-investment" type="number" id="annual-investment" [(ngModel)]="enteredaamount">
+    </div>
+    <div class="input-group">
+        <p>
+            <label for="expected-return"> Expected Return</label>
+            <input name="expected-return" type="number" id="expected-return" [(ngModel)]="enteredeamount">
+        </p>
+        <p>
+            <label for="duration">Duration</label>
+            <input name="duration" type="number" id="duration" [(ngModel)]="enteredyears">
+        </p>
+    </div>
+    <p>
+        <button type="submit">Calculate</button>
+    </p>
+</form>
